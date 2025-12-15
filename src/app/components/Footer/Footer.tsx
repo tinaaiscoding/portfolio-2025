@@ -1,6 +1,6 @@
 import Link from 'next/link';
 
-import TinaVo from '../../../../public/images/icons/tina-vo.svg';
+import Alistair from '../../../../public/images/icons/alistair.svg';
 import SectionSpacing from '../SectionSpacing/SectionSpacing';
 import './Footer.css';
 
@@ -17,26 +17,23 @@ export default function Footer() {
             <div className='footer_message_wrap flex flex-col items-start justify-between'>
               <div>
                 <p className='u-text-style-large'>
-                  Interested in collaborating on a project, have questions, or
-                  just want to say hello? I&apos;d love to hear from you!
+                  Aenean ut nisl volutpat, cursus ipsum ut, malesuada nibh.
+                  Pellentesque habitant morbi tristique senectus.
                 </p>
               </div>
               <div>
-                <Link
-                  href={'mailto:tinavo.webdev@gmail.com'}
-                  className='u-text-style-large'
-                >
-                  tinavo.webdev@gmail.com
+                <Link href='#' className='u-text-style-large'>
+                  hello@email.com
                 </Link>
               </div>
             </div>
             <div className='footer_acknowledgment_text flex flex-row justify-end'>
               <p className='u-text-style-small'>
-                I would like to acknowledge the Wurundjeri people as the
-                Traditional owners of the Kulin Nation on which I live and work.
-                I pay my respects to Elders past, present and emerging, and
-                acknowledge Aboriginal and Torres Strait Islanders as the first
-                people of Australia.
+                Mauris in odio justo. Phasellus egestas libero id iaculis
+                scelerisque. Vestibulum ut justo molestie lorem cursus dictum.
+                Vivamus mattis velit sagittis tempor consequat. Nam purus ex,
+                euismod ut pretium ac, dictum congue sapien. Nullam consectetur
+                suscipit nunc. Praesent bibendum vestibulum tempor.
               </p>
             </div>
           </div>
@@ -62,27 +59,19 @@ export default function Footer() {
 
               <ul className='footer_links_column footer_links_column flex flex-row items-end justify-end'>
                 <li className='footer_links_item'>
-                  <a
-                    href='https://www.linkedin.com/in/tinanhivo'
-                    target='_blank'
-                    className='footer_links_link'
-                  >
+                  <a href='/' className='footer_links_link'>
                     LinkedIn
                   </a>
                 </li>
                 <li className='footer_links_item'>
-                  <a
-                    href='https://github.com/tinaaiscoding'
-                    target='_blank'
-                    className='footer_links_link'
-                  >
+                  <a href='/' className='footer_links_link's>
                     Github
                   </a>
                 </li>
               </ul>
             </div>
             <div className='footer_svg_wrap'>
-              <TinaVo className='footer_svg' />
+              <Alistair className='footer_svg' />
             </div>
           </div>
         </div>

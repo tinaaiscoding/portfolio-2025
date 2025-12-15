@@ -56,9 +56,7 @@ const generalSans = localFont({
 const fonts = `${generalSans.variable} ${cabinetGrotesk.variable}`;
 
 export const metadata: Metadata = {
-  title: 'Tina Vo | Creative Web Developer Melbourne',
-  description:
-    'Tina Vo is a frontend web developer based in Melbourne, creating modern, engaging, and accessible websites with a focus on user experience and creativity.',
+  title: 'Portfolio Concept Website',
 };
 
 export default function RootLayout({
@@ -71,7 +69,6 @@ export default function RootLayout({
       <body className='antialiased'>
         <LenisScrollProvider>
           <NavbarProvider>
-            {process.env.NODE_ENV === 'development' && <GridOverlay />}
             <ScrollReset />
             <Navigation />
             {children}

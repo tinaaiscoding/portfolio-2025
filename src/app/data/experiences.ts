@@ -6,13 +6,13 @@ export type Experience = {
 
 export const experiences: Experience[] = [
   {
-    employer: 'Pixel Technologies',
-    role: 'fullstack developer',
-    date: '11.2023 / 03.2025',
+    employer: 'Company 1',
+    role: 'job title',
+    date: '01.2022 / 03.2024',
   },
   {
-    employer: 'General Assembly',
-    role: 'instructor associate',
-    date: '03.2023 / 11.2023',
+    employer: 'Company 2',
+    role: 'job title',
+    date: '04.2024 / 10.2025',
   },
 ];

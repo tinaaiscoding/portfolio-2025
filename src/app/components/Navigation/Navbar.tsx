@@ -6,7 +6,7 @@ import Link from 'next/link';
 import { useNavbar } from '@/app/utils/useNavbar';
 
 import Dot from '../../../../public/images/icons/dot.svg';
-import TinaVo from '../../../../public/images/icons/tina-vo.svg';
+import Alistair from '../../../../public/images/icons/alistair.svg';
 import './Navbar.css';
 
 export const NavbarDesktop = () => {
@@ -15,7 +15,7 @@ export const NavbarDesktop = () => {
       <div className='navbar_contain u-container'>
         <div className='navbar_layout flex items-center justify-between'>
           <Link href='/'>
-            <TinaVo className='navbar_brand_svg' />
+            <Alistair className='navbar_brand_svg' />
           </Link>
 
           <nav className='navbar_menu_wrap'>
@@ -59,7 +59,7 @@ export const NavbarMobile = () => {
       <div className='navbar_contain u-container'>
         <div className='navbar_layout flex items-center justify-between'>
           <Link href='/'>
-            <TinaVo className='navbar_brand_svg' />
+            <Alistair className='navbar_brand_svg' />
           </Link>
 
           <Hamburger

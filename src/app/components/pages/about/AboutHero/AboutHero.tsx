@@ -23,7 +23,7 @@ export default function AboutHero() {
   useEffect(() => {
     const section = aboutSectionRef.current;
     const aboutInfoSection = aboutInfoRef.current;
-    const currentSplitRef = splitRef.current
+    const currentSplitRef = splitRef.current;
     if (!section || !aboutInfoSection) return;
 
     const initAnimations = () => {
@@ -60,10 +60,10 @@ export default function AboutHero() {
           <div ref={aboutInfoRef} className='about_hero_info'>
             <div className='about_hero_text'>
               <p className='u-text-style-display-primary'>
-                I love creating beautiful digital experiences through websites,
-                design, and interactions—blending creativity with usability to
-                build clean, engaging, and functional interfaces that bring
-                ideas to life.
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin
+                tincidunt sapien diam, eu mollis turpis volutpat feugiat. Nunc
+                vitae fermentum neque, at tincidunt magna. Suspendisse aliquam
+                magna id ex tincidunt, eu varius quam porttitor.
               </p>
             </div>
           </div>

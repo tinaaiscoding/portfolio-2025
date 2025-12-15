@@ -5,13 +5,13 @@
      Theme Colors
   =============================== */
 :root {
-  --color--brand-main: #797dc7;
-  --color--brand-dark: #27296d;
-  --color--brand-light: #f3f0ff;
-  --color--brand-secondary: #ffc3e4;
+  --color--brand-main: #8075FF;
+  --color--brand-dark: #12263A;
+  --color--brand-light: #F4EDEA;
+  --color--brand-secondary: #95B2B0;
   --color--dark: black;
   --color--dark-faded: #0003;
-  --color--light: #f9f7f3;
+  --color--light: #fafafa;
   --color--light-faded: #f9f7f333;
   --color--transparent: transparent;
 }
